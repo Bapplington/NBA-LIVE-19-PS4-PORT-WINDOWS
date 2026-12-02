@@ -1,3 +1,11 @@
+<!-- bapplington-live-run:start -->
+## Bapplington Native fork
+
+This fork tracks the upstream Windows port while we test community Live Run features against the [Bapplington server](https://github.com/Bapplington/nba19-online-servidor/tree/live-run-tested-sync). Server-hosted changes include Tailscale login, lobby search, and the expanded venue lists.
+
+Native friend requests and direct lobby invites are planned work. This fork does not currently include a working implementation or a Friends test release. Follow the upstream setup below for the Native client and use your own game files.
+<!-- bapplington-live-run:end -->
+
 # NBA LIVE 19 — native PS4 port for Windows
 
 **NBA LIVE 19** (PlayStation 4, `CUSA11355`, update **1.01**) running as a **native x86-64**
